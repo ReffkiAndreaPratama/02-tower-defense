@@ -1,0 +1,21 @@
+config_version=5
+
+[application]
+
+config/name="Tower Defense: Wave System"
+config/description="Grid-based tower defense with upgrades, selling, targeted projectiles and a 20-wave campaign."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=true
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
